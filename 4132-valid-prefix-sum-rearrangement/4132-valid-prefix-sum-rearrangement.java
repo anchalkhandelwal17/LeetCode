@@ -19,9 +19,10 @@ class Solution {
                 }
                 else{
                     int j = 0;
-                    while(j < i && nums[j] == nums[i]){
-                        j++;
-                    }
+                    // while(j < i && nums[j] == nums[i]){
+                    //     j++;
+                    // }
+                    if(nums[j] == nums[i]) return new int[]{};
                     if(j == i) return new int[]{};
                     swap(nums, j, n-1);
                 }
